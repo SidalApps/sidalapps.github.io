@@ -14,15 +14,16 @@
   header{background:var(--head);color:#F3E3BF;padding:28px 20px 22px;text-align:center}
   header h1{margin:0;font-size:30px;letter-spacing:.5px}
   header p{margin:4px 0 0;color:#E0B357;font-size:15px}
-  nav{display:flex;justify-content:center;gap:8px;margin-top:18px}
+  nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
   nav button{font:inherit;font-size:15px;border:1px solid #E0B35766;background:transparent;color:#F3E3BF;border-radius:999px;padding:4px 16px;cursor:pointer}
   nav button[aria-pressed="true"]{background:#E0B357;color:#16294A;border-color:#E0B357}
   main{max-width:760px;margin:0 auto;padding:24px 18px 48px}
   section{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
   section.on{display:block}
+  h2,h3{overflow-wrap:break-word}
   h2{font-size:22px;margin:0 0 4px;color:var(--gold)}
   h3{font-size:18px;margin:22px 0 4px}
-  p,li{margin:6px 0}
+  p,li{margin:6px 0;overflow-wrap:break-word}
   ul{padding-inline-start:22px}
   .date{color:var(--muted);font-size:14px;margin-bottom:12px}
   a{color:var(--gold)}
@@ -39,13 +40,17 @@
     <button data-l="en" aria-pressed="false">English</button>
     <button data-l="fr" aria-pressed="false">Français</button>
     <button data-l="es" aria-pressed="false">Español</button>
+    <button data-l="id" aria-pressed="false">Bahasa Indonesia</button>
+    <button data-l="bn" aria-pressed="false">বাংলা</button>
+    <button data-l="fa" aria-pressed="false">فارسی</button>
+    <button data-l="ur" aria-pressed="false">اردو</button>
   </nav>
 </header>
 <main>
 
 <section id="s-ar" lang="ar" dir="rtl" class="on">
   <h2>شروط استخدام تطبيق وِرد</h2>
-  <div class="date">تاريخ السريان: 17 ديسمبر 2026</div>
+  <div class="date">تاريخ السريان: 31 ديسمبر 2026</div>
   <p>وِرد تطبيق أذكار وقرآن لأندرويد وأجهزة التلفاز، تقدّمه سيدال (sidalweb.com). باستعمالك التطبيق توافق على هذه الشروط، وعلى <a href="../privacy/#ar">سياسة الخصوصية</a>.</p>
 
   <h3>الاستعمال</h3>
@@ -67,7 +72,7 @@
   <p>أوقات الصلاة واتجاه القبلة حساب فلكي داخل جهازك بالطريقة التي تختارها، وقد تختلف دقائق عن تقويم مسجدك أو بلدك. التنبيهات والوضع الصامت تعتمد على إعدادات هاتفك وقيود البطارية فيه. نبذل جهدنا في دقتها، لكن اعتمد على مسجدك والجهة الرسمية في بلدك عند الاختلاف.</p>
 
   <h3>الخدمات التي تحتاج الإنترنت</h3>
-  <p>التلاوة، وتنزيل الترجمات الإضافية، والطقس على التلفاز، تقدّمها جهات أخرى. قد تتوقف أو تتغير دون إشعار منا، ونحن غير مسؤولين عن توفرها.</p>
+  <p>التلاوة، وتنزيل الترجمات الإضافية، والطقس، تقدّمها جهات أخرى. قد تتوقف أو تتغير دون إشعار منا، ونحن غير مسؤولين عن توفرها.</p>
 
   <h3>دون ضمان</h3>
   <p>يُقدَّم التطبيق «كما هو» دون أي ضمان. ولا نتحمل مسؤولية أي ضرر ينتج عن استعماله أو تعذّر استعماله، في الحدود التي يسمح بها القانون.</p>
@@ -81,7 +86,7 @@
 
 <section id="s-tr" lang="tr" dir="ltr">
   <h2>Vird Uygulaması Kullanım Şartları</h2>
-  <div class="date">Yürürlük tarihi: 17 Aralık 2026</div>
+  <div class="date">Yürürlük tarihi: 31 Aralık 2026</div>
   <p>Vird, Sidal (sidalweb.com) tarafından sunulan, Android telefon ve televizyonlar için bir zikir ve Kur'an uygulamasıdır. Uygulamayı kullanarak bu şartları ve <a href="../privacy/#tr">Gizlilik Politikası</a>'nı kabul etmiş olursunuz.</p>
 
   <h3>Kullanım</h3>
@@ -103,7 +108,7 @@
   <p>Namaz vakitleri ve kıble yönü, seçtiğiniz yöntemle cihazınızda yapılan astronomik bir hesaptır ve caminizin veya ülkenizin takviminden birkaç dakika farklı olabilir. Uyarılar ve sessiz mod, telefonunuzun ayarlarına ve pil kısıtlamalarına bağlıdır. Doğruluk için çaba gösteririz; fark olduğunda caminize ve ülkenizdeki resmî kuruma güvenin.</p>
 
   <h3>İnternet gerektiren hizmetler</h3>
-  <p>Tilavet, ek meallerin indirilmesi ve televizyondaki hava durumu başka kuruluşlarca sağlanır. Bunlar bizden habersiz durabilir veya değişebilir; erişilebilirliklerinden sorumlu değiliz.</p>
+  <p>Tilavet, ek meallerin indirilmesi ve hava durumu başka kuruluşlarca sağlanır. Bunlar bizden habersiz durabilir veya değişebilir; erişilebilirliklerinden sorumlu değiliz.</p>
 
   <h3>Garanti yoktur</h3>
   <p>Uygulama «olduğu gibi», hiçbir garanti olmadan sunulur. Kullanımından veya kullanılamamasından doğan zararlardan, hukukun izin verdiği ölçüde sorumlu değiliz.</p>
@@ -117,7 +122,7 @@
 
 <section id="s-en" lang="en" dir="ltr">
   <h2>Vird Terms of Use</h2>
-  <div class="date">Effective date: 17 December 2026</div>
+  <div class="date">Effective date: 31 December 2026</div>
   <p>Vird is an adhkar and Quran app for Android phones and TVs, offered by Sidal (sidalweb.com). By using the app you agree to these terms and to the <a href="../privacy/#en">Privacy Policy</a>.</p>
 
   <h3>Use</h3>
@@ -139,7 +144,7 @@
   <p>Prayer times and the Qibla direction are an astronomical calculation made on your device with the method you choose, and may differ by minutes from your mosque's or country's calendar. Alerts and silent mode depend on your phone's settings and battery restrictions. We work for accuracy, but where they differ, rely on your mosque and your country's official authority.</p>
 
   <h3>Services that need the internet</h3>
-  <p>Recitation, downloading additional translations, and the weather on the TV are provided by others. They may stop or change without notice from us, and we are not responsible for their availability.</p>
+  <p>Recitation, downloading additional translations, and the weather are provided by others. They may stop or change without notice from us, and we are not responsible for their availability.</p>
 
   <h3>No warranty</h3>
   <p>The app is provided “as is”, without any warranty. To the extent the law allows, we are not liable for any harm arising from its use or from being unable to use it.</p>
@@ -153,7 +158,7 @@
 
 <section id="s-fr" lang="fr" dir="ltr">
 <h2>Conditions d'utilisation de Vird</h2>
-  <div class="date">Date d'entrée en vigueur : 17 décembre 2026</div>
+  <div class="date">Date d'entrée en vigueur : 31 décembre 2026</div>
   <p>Vird est une application d'adhkar (invocations) et de Coran pour téléphones et téléviseurs Android, proposée par Sidal (sidalweb.com). En utilisant l'application, vous acceptez les présentes conditions ainsi que la <a href="../privacy/#fr">politique de confidentialité</a>.</p>
 
   <h3>Utilisation</h3>
@@ -175,7 +180,7 @@
   <p>Les horaires de prière et la direction de la Qibla résultent d'un calcul astronomique effectué sur votre appareil selon la méthode que vous choisissez ; ils peuvent différer de quelques minutes du calendrier de votre mosquée ou de votre pays. Les alertes et le mode silencieux dépendent des réglages de votre téléphone et de ses restrictions de batterie. Nous veillons à l'exactitude, mais en cas de différence, fiez-vous à votre mosquée et à l'autorité officielle de votre pays.</p>
 
   <h3>Services nécessitant Internet</h3>
-  <p>La récitation, le téléchargement de traductions supplémentaires et la météo sur le téléviseur sont fournis par des tiers. Ces services peuvent s'arrêter ou changer sans préavis de notre part, et nous ne sommes pas responsables de leur disponibilité.</p>
+  <p>La récitation, le téléchargement de traductions supplémentaires et la météo sont fournis par des tiers. Ces services peuvent s'arrêter ou changer sans préavis de notre part, et nous ne sommes pas responsables de leur disponibilité.</p>
 
   <h3>Absence de garantie</h3>
   <p>L'application est fournie « telle quelle », sans aucune garantie. Dans les limites permises par la loi, nous ne sommes pas responsables des dommages résultant de son utilisation ou de l'impossibilité de l'utiliser.</p>
@@ -189,7 +194,7 @@
 
 <section id="s-es" lang="es" dir="ltr">
 <h2>Condiciones de uso de Vird</h2>
-  <div class="date">Fecha de entrada en vigor: 17 de diciembre de 2026</div>
+  <div class="date">Fecha de entrada en vigor: 31 de diciembre de 2026</div>
   <p>Vird es una aplicación de adhkar (invocaciones) y Corán para teléfonos y televisores Android, ofrecida por Sidal (sidalweb.com). Al usar la aplicación, usted acepta estas condiciones y la <a href="../privacy/#es">política de privacidad</a>.</p>
 
   <h3>Uso</h3>
@@ -211,7 +216,7 @@
   <p>Los horarios de oración y la dirección de la Qibla son un cálculo astronómico realizado en su dispositivo con el método que usted elige, y pueden diferir en unos minutos del calendario de su mezquita o de su país. Los avisos y el modo silencioso dependen de los ajustes de su teléfono y de sus restricciones de batería. Procuramos la exactitud, pero si hay diferencias, guíese por su mezquita y por la autoridad oficial de su país.</p>
 
   <h3>Servicios que necesitan internet</h3>
-  <p>La recitación, la descarga de traducciones adicionales y el tiempo en el televisor los prestan terceros. Pueden interrumpirse o cambiar sin previo aviso por nuestra parte, y no somos responsables de su disponibilidad.</p>
+  <p>La recitación, la descarga de traducciones adicionales y el tiempo los prestan terceros. Pueden interrumpirse o cambiar sin previo aviso por nuestra parte, y no somos responsables de su disponibilidad.</p>
 
   <h3>Sin garantía</h3>
   <p>La aplicación se ofrece «tal cual», sin ninguna garantía. En la medida en que la ley lo permita, no somos responsables de los daños derivados de su uso o de la imposibilidad de usarla.</p>
@@ -223,16 +228,160 @@
   <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a></p>
 </section>
 
+<section id="s-id" lang="id" dir="ltr">
+  <h2>Ketentuan Penggunaan Vird</h2>
+  <div class="date">Tanggal berlaku: 31 Desember 2026</div>
+  <p>Vird adalah aplikasi zikir dan Al-Qur'an untuk ponsel dan TV Android, disediakan oleh Sidal (sidalweb.com). Dengan menggunakan aplikasi ini, Anda menyetujui ketentuan ini dan <a href="../privacy/#id">Kebijakan Privasi</a>.</p>
+
+  <h3>Penggunaan</h3>
+  <p>Aplikasi ini gratis dan tanpa iklan; diperuntukkan bagi penggunaan pribadi Anda serta masjid atau rumah Anda. Aplikasi dan isinya tidak boleh dijual, dan berkas atau isinya tidak boleh disalin lalu diterbitkan kembali di aplikasi atau situs lain.</p>
+
+  <h3>Al-Qur'an dan konten pihak lain</h3>
+  <ul>
+    <li><strong>Teks mushaf</strong> berasal dari Kompleks Percetakan Al-Qur'an Raja Fahd (rasm Utsmani, riwayat Hafs) dan ditampilkan apa adanya, tanpa perubahan apa pun.</li>
+    <li><strong>Terjemahan makna dan tafsir</strong> berasal dari Ensiklopedia Al-Qur'an (QuranEnc.com) dan ditampilkan sebagaimana diterbitkan, tanpa diubah; semuanya adalah terjemahan makna Al-Qur'an, bukan Al-Qur'an itu sendiri.</li>
+    <li><strong>Tilawah</strong> berasal dari Quran Foundation (Quran.com dan QuranicAudio.com); hak atas setiap tilawah dimiliki oleh qarinya. Unduhan hanya untuk didengarkan di dalam aplikasi dan tetap berada di penyimpanan pribadi aplikasi di perangkat Anda; berkasnya tidak boleh disalin atau diterbitkan. Jika yayasan tersebut meminta suatu tilawah dihapus, atau sumbernya berubah, kami menghapus atau menggantinya melalui pembaruan aplikasi, dan pembaruan itu menghapus unduhannya di perangkat Anda.</li>
+    <li>Sumber zikir, fon, dan data lainnya tercantum di “Tentang”, masing-masing dengan lisensinya sendiri.</li>
+    <li>Vird adalah aplikasi independen, bukan aplikasi resmi Quran Foundation, Ensiklopedia Al-Qur'an, maupun Kompleks Raja Fahd.</li>
+  </ul>
+
+  <h3>Penghormatan terhadap Kitab Allah</h3>
+  <p>Ayat, tilawah, atau gambar berbagi dari aplikasi ini tidak boleh digunakan bersama konten yang menghina Islam, memutarbalikkan makna Al-Qur'an, menyerukan kebencian atau ekstremisme, ataupun melanggar hukum atau kesusilaan.</p>
+
+  <h3>Waktu salat dan peringatan</h3>
+  <p>Waktu salat dan arah kiblat adalah hasil perhitungan astronomi di perangkat Anda dengan metode yang Anda pilih, dan dapat berbeda beberapa menit dari jadwal masjid atau negara Anda. Peringatan dan mode senyap bergantung pada pengaturan ponsel dan pembatasan baterainya. Kami mengupayakan ketepatan, tetapi jika ada perbedaan, ikutilah masjid Anda dan lembaga resmi di negara Anda.</p>
+
+  <h3>Layanan yang memerlukan internet</h3>
+  <p>Tilawah, pengunduhan terjemahan tambahan, dan cuaca disediakan oleh pihak lain. Layanan itu dapat berhenti atau berubah tanpa pemberitahuan dari kami, dan kami tidak bertanggung jawab atas ketersediaannya.</p>
+
+  <h3>Tanpa jaminan</h3>
+  <p>Aplikasi ini disediakan “sebagaimana adanya”, tanpa jaminan apa pun. Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas kerugian yang timbul dari penggunaannya atau dari ketidakmampuan menggunakannya.</p>
+
+  <h3>Perubahan</h3>
+  <p>Kami dapat memperbarui ketentuan ini, dan akan mengubah tanggal berlakunya di halaman ini. Terus menggunakan aplikasi setelah itu berarti Anda menerimanya.</p>
+
+  <h3>Kontak</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a></p>
+</section>
+
+<section id="s-bn" lang="bn" dir="ltr">
+  <h2>ভির্দ ব্যবহারের শর্তাবলি</h2>
+  <div class="date">কার্যকর হওয়ার তারিখ: ৩১ ডিসেম্বর ২০২৬</div>
+  <p>ভির্দ অ্যান্ড্রয়েড ফোন ও টিভির জন্য যিকির ও কুরআনের একটি অ্যাপ, যা Sidal (sidalweb.com) প্রদান করে। অ্যাপটি ব্যবহার করলে আপনি এই শর্তাবলি এবং <a href="../privacy/#bn">গোপনীয়তা নীতি</a> মেনে নিচ্ছেন।</p>
+
+  <h3>ব্যবহার</h3>
+  <p>অ্যাপটি বিনামূল্যে ও বিজ্ঞাপনহীন; এটি আপনার ব্যক্তিগত ব্যবহার এবং আপনার মসজিদ বা বাড়ির জন্য। অ্যাপ বা এর বিষয়বস্তু বিক্রি করা যাবে না, এবং এর ফাইল বা বিষয়বস্তু কপি করে অন্য কোনো অ্যাপ বা ওয়েবসাইটে পুনঃপ্রকাশ করা যাবে না।</p>
+
+  <h3>পবিত্র কুরআন ও অন্যদের বিষয়বস্তু</h3>
+  <ul>
+    <li><strong>মুসহাফের পাঠ</strong> বাদশাহ ফাহদ কুরআন মুদ্রণ কমপ্লেক্সের (উসমানী লিপি, হাফসের রেওয়ায়াত); কোনো পরিবর্তন ছাড়াই হুবহু দেখানো হয়।</li>
+    <li><strong>অর্থের অনুবাদ ও তাফসীর</strong> কুরআন এনসাইক্লোপিডিয়া (QuranEnc.com) থেকে নেওয়া এবং যেভাবে প্রকাশিত সেভাবেই, অপরিবর্তিত দেখানো হয়; এগুলো কুরআনের অর্থের অনুবাদ, স্বয়ং কুরআন নয়।</li>
+    <li><strong>তিলাওয়াত</strong> Quran Foundation (Quran.com ও QuranicAudio.com) থেকে নেওয়া; প্রতিটি তিলাওয়াতের স্বত্ব তার কারীর। ডাউনলোড শুধু অ্যাপের ভেতরে শোনার জন্য এবং তা আপনার ডিভাইসে অ্যাপের নিজস্ব সংরক্ষণস্থানেই থাকে; ফাইলগুলো কপি বা প্রকাশ করা যাবে না। ফাউন্ডেশন কোনো তিলাওয়াত সরাতে বললে বা তার উৎস বদলালে আমরা অ্যাপের আপডেটে তা সরিয়ে দিই বা বদলে দিই, এবং সেই আপডেট আপনার ডিভাইসে ডাউনলোড করা অংশও মুছে দেয়।</li>
+    <li>যিকির, ফন্ট ও অন্যান্য তথ্যের উৎস “সম্পর্কে” পাতায় উল্লেখ করা আছে, প্রতিটি তার নিজস্ব লাইসেন্সের অধীনে।</li>
+    <li>ভির্দ একটি স্বাধীন অ্যাপ; এটি Quran Foundation, কুরআন এনসাইক্লোপিডিয়া বা বাদশাহ ফাহদ কমপ্লেক্সের আনুষ্ঠানিক অ্যাপ নয়।</li>
+  </ul>
+
+  <h3>আল্লাহর কিতাবের প্রতি সম্মান</h3>
+  <p>অ্যাপের আয়াত, তিলাওয়াত বা শেয়ারের ছবি এমন বিষয়বস্তুর সঙ্গে ব্যবহার করা যাবে না যা ইসলামকে অবমাননা করে, কুরআনের অর্থ বিকৃত করে, ঘৃণা বা চরমপন্থার আহ্বান জানায়, অথবা বেআইনি বা অশালীন।</p>
+
+  <h3>নামাজের সময় ও সতর্কবার্তা</h3>
+  <p>নামাজের সময় ও কিবলার দিক আপনার বেছে নেওয়া পদ্ধতিতে আপনার ডিভাইসে করা জ্যোতির্বৈজ্ঞানিক হিসাব; তা আপনার মসজিদ বা দেশের সময়সূচি থেকে কয়েক মিনিট আলাদা হতে পারে। সতর্কবার্তা ও নীরব মোড আপনার ফোনের সেটিংস ও ব্যাটারির সীমাবদ্ধতার ওপর নির্ভর করে। আমরা নির্ভুলতার চেষ্টা করি, তবে পার্থক্য থাকলে আপনার মসজিদ ও আপনার দেশের সরকারি কর্তৃপক্ষের ওপর নির্ভর করুন।</p>
+
+  <h3>যেসব সেবায় ইন্টারনেট লাগে</h3>
+  <p>তিলাওয়াত, অতিরিক্ত অনুবাদ ডাউনলোড এবং আবহাওয়া অন্যরা সরবরাহ করে। আমাদের পক্ষ থেকে কোনো পূর্বঘোষণা ছাড়াই এগুলো বন্ধ হতে বা বদলাতে পারে, এবং এগুলোর প্রাপ্যতার জন্য আমরা দায়ী নই।</p>
+
+  <h3>কোনো নিশ্চয়তা নেই</h3>
+  <p>অ্যাপটি “যেমন আছে” তেমনই, কোনো নিশ্চয়তা ছাড়া প্রদান করা হয়। আইনের অনুমোদিত সীমার মধ্যে, এটি ব্যবহার করা বা ব্যবহার করতে না পারার কারণে হওয়া কোনো ক্ষতির জন্য আমরা দায়ী নই।</p>
+
+  <h3>পরিবর্তন</h3>
+  <p>আমরা এই শর্তাবলি হালনাগাদ করতে পারি; তখন এই পাতায় কার্যকর হওয়ার তারিখ বদলে দেব। এরপরও অ্যাপটি ব্যবহার করতে থাকার অর্থ আপনি সেগুলো মেনে নিয়েছেন।</p>
+
+  <h3>যোগাযোগ</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a></p>
+</section>
+
+<section id="s-fa" lang="fa" dir="rtl">
+  <h2>شرایط استفاده از وِرد</h2>
+  <div class="date">تاریخ اجرا: ۳۱ دسامبر ۲۰۲۶</div>
+  <p>وِرد برنامه‌ای برای اذکار و قرآن روی گوشی‌ها و تلویزیون‌های اندرویدی است که Sidal (sidalweb.com) آن را ارائه می‌کند. با استفاده از برنامه، این شرایط و <a href="../privacy/#fa">سیاست حریم خصوصی</a> را می‌پذیرید.</p>
+
+  <h3>استفاده</h3>
+  <p>برنامه رایگان و بدون تبلیغ است و برای استفادهٔ شخصی شما و مسجد یا خانهٔ شماست. برنامه و محتوای آن را نمی‌توان فروخت، و فایل‌ها یا محتوای آن را نمی‌توان کپی و در برنامه یا وب‌سایت دیگری بازنشر کرد.</p>
+
+  <h3>قرآن کریم و محتوای دیگران</h3>
+  <ul>
+    <li><strong>متن مصحف</strong> از مجمع ملک فهد برای چاپ قرآن کریم است (رسم عثمانی، روایت حفص) و همان‌گونه که هست، بدون هیچ تغییری نمایش داده می‌شود.</li>
+    <li><strong>ترجمه‌های معانی و تفسیر</strong> از دانشنامهٔ قرآن کریم (QuranEnc.com) است و همان‌گونه که منتشر شده، بدون دستکاری نمایش داده می‌شود؛ این‌ها ترجمهٔ معانی قرآن‌اند، نه خود قرآن.</li>
+    <li><strong>تلاوت‌ها</strong> از بنیاد قرآن (Quran.com و QuranicAudio.com) است؛ حقوق هر تلاوت از آنِ قاری آن است. دانلود فقط برای شنیدن درون برنامه است و در فضای خصوصی برنامه روی دستگاه شما می‌ماند؛ فایل‌ها را نمی‌توان کپی یا منتشر کرد. اگر بنیاد حذف تلاوتی را بخواهد یا منبع آن تغییر کند، در به‌روزرسانی برنامه آن را حذف یا جایگزین می‌کنیم، و همان به‌روزرسانی آنچه را از آن روی دستگاه شما دانلود شده پاک می‌کند.</li>
+    <li>منابع اذکار، قلم‌ها و دیگر داده‌ها در «دربارهٔ برنامه» آمده است، هر یک با مجوز خودش.</li>
+    <li>وِرد برنامه‌ای مستقل است و برنامهٔ رسمی بنیاد قرآن، دانشنامهٔ قرآن کریم یا مجمع ملک فهد نیست.</li>
+  </ul>
+
+  <h3>احترام به کتاب خدا</h3>
+  <p>آیات، تلاوت‌ها یا تصویرهای اشتراک‌گذاری برنامه را نمی‌توان همراه محتوایی به کار برد که به اسلام توهین کند، معنای قرآن را تحریف کند، به نفرت یا افراط‌گرایی فراخواند، یا خلاف قانون یا اخلاق باشد.</p>
+
+  <h3>اوقات نماز و هشدارها</h3>
+  <p>اوقات نماز و جهت قبله محاسبه‌ای نجومی است که با روش انتخابی شما روی دستگاهتان انجام می‌شود و ممکن است چند دقیقه با تقویم مسجد یا کشور شما فرق داشته باشد. هشدارها و حالت بی‌صدا به تنظیمات گوشی و محدودیت‌های باتری آن بستگی دارد. برای دقت می‌کوشیم، اما اگر اختلافی بود، مسجد خود و مرجع رسمی کشورتان را ملاک قرار دهید.</p>
+
+  <h3>خدماتی که به اینترنت نیاز دارند</h3>
+  <p>تلاوت، دانلود ترجمه‌های اضافی و آب‌وهوا را دیگران فراهم می‌کنند. این خدمات ممکن است بدون اطلاع قبلی از سوی ما متوقف شوند یا تغییر کنند، و ما مسئول در دسترس بودنشان نیستیم.</p>
+
+  <h3>بدون ضمانت</h3>
+  <p>برنامه «همان‌گونه که هست» و بدون هیچ ضمانتی ارائه می‌شود. تا جایی که قانون اجازه دهد، مسئول زیان ناشی از استفاده یا ناتوانی در استفاده از آن نیستیم.</p>
+
+  <h3>تغییرات</h3>
+  <p>ممکن است این شرایط را به‌روز کنیم؛ در آن صورت تاریخ اجرای آن را در این صفحه تغییر می‌دهیم. ادامهٔ استفاده از برنامه پس از آن به معنای پذیرفتن آن‌هاست.</p>
+
+  <h3>تماس</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a></p>
+</section>
+
+<section id="s-ur" lang="ur" dir="rtl">
+  <h2>وِرد کے استعمال کی شرائط</h2>
+  <div class="date">نفاذ کی تاریخ: 31 دسمبر 2026</div>
+  <p>وِرد اینڈرائیڈ فون اور ٹی وی کے لیے اذکار اور قرآن کی ایپ ہے، جسے Sidal (sidalweb.com) پیش کرتا ہے۔ ایپ استعمال کرنے سے آپ ان شرائط اور <a href="../privacy/#ur">رازداری کی پالیسی</a> سے اتفاق کرتے ہیں۔</p>
+
+  <h3>استعمال</h3>
+  <p>ایپ مفت اور بغیر اشتہار ہے؛ یہ آپ کے ذاتی استعمال اور آپ کی مسجد یا گھر کے لیے ہے۔ ایپ یا اس کا مواد بیچا نہیں جا سکتا، اور اس کی فائلیں یا مواد نقل کر کے کسی دوسری ایپ یا ویب سائٹ پر دوبارہ شائع نہیں کیا جا سکتا۔</p>
+
+  <h3>قرآن کریم اور دوسروں کا مواد</h3>
+  <ul>
+    <li><strong>مصحف کا متن</strong> شاہ فہد قرآن کریم پرنٹنگ کمپلیکس کا ہے (رسمِ عثمانی، روایتِ حفص) اور بغیر کسی تبدیلی کے جوں کا توں دکھایا جاتا ہے۔</li>
+    <li><strong>معانی کے ترجمے اور تفسیر</strong> قرآن انسائیکلوپیڈیا (QuranEnc.com) سے ہیں اور جیسے شائع ہوئے ویسے ہی، بغیر رد و بدل دکھائے جاتے ہیں؛ یہ قرآن کے معانی کا ترجمہ ہیں، خود قرآن نہیں۔</li>
+    <li><strong>تلاوتیں</strong> قرآن فاؤنڈیشن (Quran.com اور QuranicAudio.com) سے ہیں؛ ہر تلاوت کے حقوق اس کے قاری کے ہیں۔ ڈاؤن لوڈ صرف ایپ کے اندر سننے کے لیے ہے اور آپ کے آلے پر ایپ کی نجی جگہ میں رہتا ہے؛ فائلیں نقل یا شائع نہیں کی جا سکتیں۔ اگر فاؤنڈیشن کسی تلاوت کو ہٹانے کا کہے یا اس کا ماخذ بدل جائے تو ہم ایپ کے اپ ڈیٹ میں اسے ہٹا یا بدل دیتے ہیں، اور وہی اپ ڈیٹ آپ کے آلے پر اس کا ڈاؤن لوڈ شدہ حصہ حذف کر دیتا ہے۔</li>
+    <li>اذکار، فونٹس اور دوسرے ڈیٹا کے ماخذ «ایپ کے بارے میں» میں درج ہیں، ہر ایک اپنے لائسنس کے تحت۔</li>
+    <li>وِرد ایک آزاد ایپ ہے؛ یہ قرآن فاؤنڈیشن، قرآن انسائیکلوپیڈیا یا شاہ فہد کمپلیکس کی سرکاری ایپ نہیں۔</li>
+  </ul>
+
+  <h3>اللہ کی کتاب کا احترام</h3>
+  <p>ایپ کی آیات، تلاوتیں یا شیئر کی تصویریں ایسے مواد کے ساتھ استعمال نہیں کی جا سکتیں جو اسلام کی توہین کرے، قرآن کے معنی بگاڑے، نفرت یا انتہا پسندی کی دعوت دے، یا خلافِ قانون یا خلافِ اخلاق ہو۔</p>
+
+  <h3>اوقاتِ نماز اور الرٹ</h3>
+  <p>نماز کے اوقات اور قبلے کی سمت ایک فلکیاتی حساب ہے جو آپ کے منتخب طریقے سے آپ کے آلے پر ہوتا ہے، اور آپ کی مسجد یا ملک کے کیلنڈر سے چند منٹ مختلف ہو سکتا ہے۔ الرٹ اور خاموش موڈ آپ کے فون کی ترتیبات اور بیٹری کی پابندیوں پر منحصر ہیں۔ ہم درستی کی کوشش کرتے ہیں، لیکن فرق ہو تو اپنی مسجد اور اپنے ملک کے سرکاری ادارے پر اعتماد کریں۔</p>
+
+  <h3>وہ خدمات جنہیں انٹرنیٹ چاہیے</h3>
+  <p>تلاوت، اضافی ترجموں کا ڈاؤن لوڈ اور موسم دوسرے ادارے فراہم کرتے ہیں۔ یہ ہماری طرف سے اطلاع کے بغیر بند یا تبدیل ہو سکتی ہیں، اور ہم ان کی دستیابی کے ذمہ دار نہیں۔</p>
+
+  <h3>کوئی ضمانت نہیں</h3>
+  <p>ایپ «جیسی ہے ویسی ہی»، بغیر کسی ضمانت کے پیش کی جاتی ہے۔ قانون کی اجازت کی حد تک، ہم اس کے استعمال یا استعمال نہ کر سکنے سے ہونے والے کسی نقصان کے ذمہ دار نہیں۔</p>
+
+  <h3>تبدیلیاں</h3>
+  <p>ہم ان شرائط کو تازہ کر سکتے ہیں؛ تب اس صفحے پر ان کے نفاذ کی تاریخ بدل دیں گے۔ اس کے بعد ایپ کا استعمال جاری رکھنے کا مطلب ہے کہ آپ انہیں قبول کرتے ہیں۔</p>
+
+  <h3>رابطہ</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a></p>
+</section>
+
 </main>
 <footer>© 2026 Sidal · <a href="https://www.sidalweb.com/">sidalweb.com</a></footer>
 <script>
 (function(){
-  var sub={ar:"شروط الاستخدام",tr:"Kullanım Şartları",en:"Terms of Use",fr:"Conditions d'utilisation",es:"Condiciones de uso"};
+  var sub={ar:"شروط الاستخدام",tr:"Kullanım Şartları",en:"Terms of Use",fr:"Conditions d'utilisation",es:"Condiciones de uso",id:"Ketentuan Penggunaan",bn:"ব্যবহারের শর্তাবলি",fa:"شرایط استفاده",ur:"استعمال کی شرائط"};
   function show(l){
     if(!sub[l]) l="ar";
     document.querySelectorAll("section").forEach(function(s){s.classList.toggle("on",s.id==="s-"+l)});
     document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
-    document.documentElement.lang=l; document.documentElement.dir=(l==="ar")?"rtl":"ltr";
+    document.documentElement.lang=l; document.documentElement.dir=/^(ar|fa|ur)$/.test(l)?"rtl":"ltr";
     document.getElementById("sub").textContent=sub[l];
     if(history.replaceState) history.replaceState(null,"","#"+l);
   }

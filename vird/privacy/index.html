@@ -20,9 +20,10 @@
   main{max-width:760px;margin:0 auto;padding:24px 18px 48px}
   section{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
   section.on{display:block}
+  h2,h3{overflow-wrap:break-word}
   h2{font-size:22px;margin:0 0 4px;color:var(--gold)}
   h3{font-size:18px;margin:22px 0 4px}
-  p,li{margin:6px 0}
+  p,li{margin:6px 0;overflow-wrap:break-word}
   ul{padding-inline-start:22px}
   .date{color:var(--muted);font-size:14px;margin-bottom:12px}
   a{color:var(--gold)}
@@ -39,13 +40,17 @@
     <button data-l="en" aria-pressed="false">English</button>
     <button data-l="fr" aria-pressed="false">Français</button>
     <button data-l="es" aria-pressed="false">Español</button>
+    <button data-l="id" aria-pressed="false">Bahasa Indonesia</button>
+    <button data-l="bn" aria-pressed="false">বাংলা</button>
+    <button data-l="fa" aria-pressed="false">فارسی</button>
+    <button data-l="ur" aria-pressed="false">اردو</button>
   </nav>
 </header>
 <main>
 
 <section id="s-ar" lang="ar" dir="rtl" class="on">
   <h2>سياسة الخصوصية لتطبيق وِرد</h2>
-  <div class="date">تاريخ السريان: 17 ديسمبر 2026 (تحلّ محل نسخة 8 ديسمبر 2026)</div>
+  <div class="date">تاريخ السريان: 31 ديسمبر 2026</div>
   <p>وِرد تطبيق أذكار وقرآن لأندرويد وأجهزة التلفاز، تقدّمه سيدال (sidalweb.com) بلا مقابل وبلا إعلانات. تشرح هذه الصفحة ما يبقى على جهازك، وما يتصل بالإنترنت ومتى. الخلاصة: <strong>لا نجمع أي بيانات عنك، ولا حساب ولا تسجيل، ولا إعلانات ولا تحليلات ولا تتبّع، وليس لنا خادم يصله شيء منك.</strong></p>
 
   <h3>ما يعمل بلا إنترنت</h3>
@@ -55,7 +60,7 @@
   <ul>
     <li><strong>تلاوة القرآن:</strong> حين تشغّل تلاوة أو تنزّل سورة، يجلب التطبيق ملفات الصوت من نطاقات مؤسسة القرآن (Quran Foundation، صاحبة Quran.com وQuranReflect): verses.quran.com وmirrors.quranicaudio.com. يصل إليهم ما يصل إلى أي موقع تفتحه: عنوان جهازك على الشبكة (IP) واسم الملف المطلوب. لا نرسل معه أي معرّف لك. الملفات التي تنزّلها تُحفظ في مساحة التطبيق الخاصة على جهازك، وتحذفها متى شئت من صفحة القارئ، وتُحذف بحذف التطبيق. سياسة خصوصيتهم: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
     <li><strong>ترجمات المصحف وتفاسيره الإضافية:</strong> إن طلبت تنزيل ترجمة بلغة أخرى، يجلبها التطبيق من موسوعة القرآن الكريم (QuranEnc). يصلهم عنوان جهازك على الشبكة واسم الملف. سياسة خصوصيتهم: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
-    <li><strong>الطقس على شاشة التلفاز (مطفأ افتراضياً):</strong> إن فعّلته، يرسل التطبيق إلى Open-Meteo إحداثيات مدينتك المختارة مقرّبة إلى نحو 10 كم، لا موقع جهازك الدقيق، مع عنوان الجهاز على الشبكة، ما دامت الشاشة مفتوحة. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>الطقس (مطفأ افتراضياً):</strong> إن اخترته في تطبيق مصغّر على الهاتف، أو فعّلته على التلفاز، يرسل التطبيق إلى Open-Meteo إحداثيات مدينتك المختارة مقرّبة إلى نحو 10 كم، لا موقع جهازك الدقيق، مع عنوان الجهاز على الشبكة. على الهاتف يحدث ذلك حين يُحدَّث التطبيق المصغّر (عند كل صلاة أو حين تفتح التطبيق) وحين تفتح صفحة الطقس، وعلى التلفاز ما دامت الشاشة مفتوحة. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
     <li><strong>البحث بالصوت:</strong> زر الميكروفون يسلّم كلامك إلى خدمة التعرّف على الكلام في هاتفك (غالباً من Google). إن لم تكن حزمة لغتك منزّلة على الهاتف، قد ترسل الخدمة صوتك إلى Google لتحويله إلى نص، بحسب إعدادات هاتفك. وِرد لا يسجّل صوتك ولا يأخذ إلا النص. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
     <li><strong>الربط بالتلفاز («تلفازي»):</strong> الهاتف وتطبيق وِرد على التلفاز يتحادثان داخل شبكة بيتك فقط (الإعدادات، والتلاوة، والإعلانات التي تكتبها لشاشة المسجد). لا يمرّ شيء من ذلك بالإنترنت ولا بأي خادم.</li>
   </ul>
@@ -115,7 +120,7 @@
 
 <section id="s-tr" lang="tr" dir="ltr">
   <h2>Vird Uygulaması Gizlilik Politikası</h2>
-  <div class="date">Yürürlük tarihi: 17 Aralık 2026 (8 Aralık 2026 sürümünün yerini alır)</div>
+  <div class="date">Yürürlük tarihi: 31 Aralık 2026</div>
   <p>Vird, Sidal (sidalweb.com) tarafından ücretsiz ve reklamsız sunulan, Android telefon ve televizyonlar için bir zikir ve Kur'an uygulamasıdır. Bu sayfa, nelerin cihazınızda kaldığını ve neyin ne zaman internete bağlandığını açıklar. Özetle: <strong>Sizinle ilgili hiçbir veri toplamayız; hesap, kayıt, reklam, analiz veya takip yoktur; size ait bir şeyin ulaştığı bir sunucumuz yoktur.</strong></p>
 
   <h3>İnternetsiz çalışanlar</h3>
@@ -125,7 +130,7 @@
   <ul>
     <li><strong>Kur'an tilaveti:</strong> Bir tilaveti başlattığınızda veya bir sureyi indirdiğinizde ses dosyaları Kur'an Vakfı'nın (Quran Foundation; Quran.com ve QuranReflect'in sahibi) alan adlarından alınır: verses.quran.com ve mirrors.quranicaudio.com. Onlara, açtığınız her sitenin aldığı bilgi ulaşır: cihazınızın ağ adresi (IP) ve istenen dosyanın adı. Bununla birlikte sizi tanıtan hiçbir bilgi göndermeyiz. İndirdiğiniz dosyalar cihazınızda uygulamanın özel alanında saklanır; okuyucu sayfasından istediğiniz zaman silebilirsiniz, uygulama silinince de silinir. Gizlilik politikaları: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
     <li><strong>Ek Mushaf mealleri ve tefsirleri:</strong> Başka bir dilde meal indirmek isterseniz uygulama onu Kur'an-ı Kerim Ansiklopedisi'nden (QuranEnc) alır. Onlara cihazınızın ağ adresi ve dosyanın adı ulaşır. Gizlilik politikaları: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
-    <li><strong>Televizyon ekranında hava durumu (varsayılan olarak kapalı):</strong> Açarsanız uygulama Open-Meteo'ya, cihazınızın tam konumunu değil, seçtiğiniz şehrin yaklaşık 10 km'ye yuvarlanmış koordinatlarını ve cihazın ağ adresini, ekran açık kaldığı sürece gönderir. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>Hava durumu (varsayılan olarak kapalı):</strong> Telefondaki bir widget için seçerseniz veya televizyonda açarsanız uygulama Open-Meteo'ya, cihazınızın tam konumunu değil, seçtiğiniz şehrin yaklaşık 10 km'ye yuvarlanmış koordinatlarını ve cihazın ağ adresini gönderir. Telefonda bu, widget yenilenirken (her namaz vaktinde veya uygulamayı açtığınızda) ve hava durumu sayfasını açtığınızda; televizyonda ise ekran açık kaldığı sürece olur. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
     <li><strong>Sesle arama:</strong> Mikrofon düğmesi sözlerinizi telefonunuzdaki konuşma tanıma hizmetine (çoğunlukla Google) verir. Dil paketiniz telefonda indirili değilse, telefon ayarlarınıza göre bu hizmet sesinizi yazıya çevirmek için Google'a gönderebilir. Vird sesinizi kaydetmez, yalnızca yazıyı alır. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
     <li><strong>Televizyon bağlantısı («Televizyonum»):</strong> Telefon ile televizyondaki Vird yalnızca evinizin ağı içinde konuşur (ayarlar, tilavet, cami ekranı için yazdığınız duyurular). Bunların hiçbiri internete veya bir sunucuya gitmez.</li>
   </ul>
@@ -185,7 +190,7 @@
 
 <section id="s-en" lang="en" dir="ltr">
   <h2>Vird Privacy Policy</h2>
-  <div class="date">Effective date: 17 December 2026 (replaces the version of 8 December 2026)</div>
+  <div class="date">Effective date: 31 December 2026</div>
   <p>Vird is an adhkar and Quran app for Android phones and TVs, offered free and without ads by Sidal (sidalweb.com). This page explains what stays on your device and what connects to the internet, and when. In short: <strong>we collect no data about you; there is no account, sign-up, advertising, analytics or tracking, and we have no server that anything of yours reaches.</strong></p>
 
   <h3>What works without internet</h3>
@@ -195,7 +200,7 @@
   <ul>
     <li><strong>Quran recitation:</strong> when you play a recitation or download a surah, the audio files are fetched from the domains of the Quran Foundation (the organisation behind Quran.com and QuranReflect): verses.quran.com and mirrors.quranicaudio.com. They receive what any website you open receives: your device's network address (IP) and the name of the file requested. We send nothing that identifies you with it. Files you download are kept in the app's private storage on your device; you can delete them at any time from the reciter page, and they are removed when the app is uninstalled. Their privacy policy: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
     <li><strong>Additional Mushaf translations and tafsir:</strong> if you choose to download a translation in another language, the app fetches it from the Noble Qur'an Encyclopedia (QuranEnc). They receive your device's network address and the file name. Their privacy policy: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
-    <li><strong>Weather on the TV screen (off by default):</strong> if you turn it on, the app sends Open-Meteo your chosen city's coordinates rounded to about 10 km, not your device's exact location, together with the device's network address, while the screen is open. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>Weather (off by default):</strong> if you choose it for a widget on the phone, or turn it on on the TV, the app sends Open-Meteo your chosen city's coordinates rounded to about 10 km, not your device's exact location, together with the device's network address. On the phone this happens when the widget is refreshed (at each prayer, or when you open the app) and when you open the weather page; on the TV, while the screen is open. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
     <li><strong>Voice search:</strong> the microphone button hands your words to your phone's speech-recognition service (usually Google's). If your language pack is not downloaded on the phone, that service may send your voice to Google to turn it into text, according to your phone's settings. Vird does not record your voice and receives only the text. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
     <li><strong>TV link (“My TV”):</strong> the phone and Vird on the TV talk only inside your home network (settings, recitation, and notices you write for the mosque screen). None of it goes over the internet or to any server.</li>
   </ul>
@@ -255,7 +260,7 @@
 
 <section id="s-fr" lang="fr" dir="ltr">
   <h2>Politique de confidentialité de Vird</h2>
-  <div class="date">Date d'entrée en vigueur : 17 décembre 2026 (remplace la version du 8 décembre 2026)</div>
+  <div class="date">Date d'entrée en vigueur : 31 décembre 2026</div>
   <p>Vird est une application d'adhkar (invocations) et de Coran pour téléphones et téléviseurs Android, proposée gratuitement et sans publicité par Sidal (sidalweb.com). Cette page explique ce qui reste sur votre appareil, ce qui se connecte à Internet, et à quel moment. En résumé : <strong>nous ne collectons aucune donnée vous concernant ; il n'y a ni compte, ni inscription, ni publicité, ni statistiques d'utilisation, ni suivi, et nous n'avons aucun serveur auquel parvienne quoi que ce soit de vous.</strong></p>
 
   <h3>Ce qui fonctionne sans Internet</h3>
@@ -265,7 +270,7 @@
   <ul>
     <li><strong>Récitation du Coran :</strong> lorsque vous lancez une récitation ou téléchargez une sourate, les fichiers audio sont récupérés sur les domaines de la Quran Foundation (l'organisation à l'origine de Quran.com et de QuranReflect) : verses.quran.com et mirrors.quranicaudio.com. Ils reçoivent ce que reçoit tout site web que vous ouvrez : l'adresse réseau (IP) de votre appareil et le nom du fichier demandé. Nous n'y joignons rien qui vous identifie. Les fichiers téléchargés sont conservés dans l'espace privé de l'application sur votre appareil ; vous pouvez les supprimer à tout moment depuis la page du récitateur, et ils sont effacés lors de la désinstallation de l'application. Leur politique de confidentialité : <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
     <li><strong>Traductions et tafsirs supplémentaires du Mushaf :</strong> si vous choisissez de télécharger une traduction dans une autre langue, l'application la récupère auprès de l'Encyclopédie du Noble Coran (QuranEnc). Elle reçoit l'adresse réseau de votre appareil et le nom du fichier. Sa politique de confidentialité : <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
-    <li><strong>Météo sur l'écran du téléviseur (désactivée par défaut) :</strong> si vous l'activez, l'application envoie à Open-Meteo les coordonnées de la ville choisie, arrondies à environ 10 km, et non la position exacte de votre appareil, ainsi que l'adresse réseau de l'appareil, tant que l'écran est ouvert. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>Météo (désactivée par défaut) :</strong> si vous la choisissez pour un widget sur le téléphone, ou l'activez sur le téléviseur, l'application envoie à Open-Meteo les coordonnées de la ville choisie, arrondies à environ 10 km, et non la position exacte de votre appareil, ainsi que l'adresse réseau de l'appareil. Sur le téléphone, cela se produit lorsque le widget est actualisé (à chaque prière ou à l'ouverture de l'application) et lorsque vous ouvrez la page météo ; sur le téléviseur, tant que l'écran est ouvert. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
     <li><strong>Recherche vocale :</strong> le bouton du microphone transmet vos paroles au service de reconnaissance vocale de votre téléphone (généralement celui de Google). Si le pack de votre langue n'est pas téléchargé sur le téléphone, ce service peut envoyer votre voix à Google pour la convertir en texte, selon les réglages de votre téléphone. Vird n'enregistre pas votre voix et ne reçoit que le texte. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
     <li><strong>Liaison avec le téléviseur (« Ma télé ») :</strong> le téléphone et Vird sur le téléviseur communiquent uniquement à l'intérieur du réseau de votre domicile (réglages, récitation et annonces que vous rédigez pour l'écran de la mosquée). Rien de tout cela ne passe par Internet ni par un serveur.</li>
   </ul>
@@ -325,7 +330,7 @@
 
 <section id="s-es" lang="es" dir="ltr">
   <h2>Política de privacidad de Vird</h2>
-  <div class="date">Fecha de entrada en vigor: 17 de diciembre de 2026 (sustituye a la versión del 8 de diciembre de 2026)</div>
+  <div class="date">Fecha de entrada en vigor: 31 de diciembre de 2026</div>
   <p>Vird es una aplicación de adhkar (invocaciones) y Corán para teléfonos y televisores Android, ofrecida de forma gratuita y sin anuncios por Sidal (sidalweb.com). Esta página explica qué permanece en su dispositivo, qué se conecta a internet y cuándo. En resumen: <strong>no recopilamos ningún dato sobre usted; no hay cuenta, registro, publicidad, analíticas ni seguimiento, y no tenemos ningún servidor al que llegue nada suyo.</strong></p>
 
   <h3>Lo que funciona sin internet</h3>
@@ -335,7 +340,7 @@
   <ul>
     <li><strong>Recitación del Corán:</strong> cuando reproduce una recitación o descarga una sura, los archivos de audio se obtienen de los dominios de la Quran Foundation (la organización responsable de Quran.com y QuranReflect): verses.quran.com y mirrors.quranicaudio.com. Reciben lo mismo que cualquier sitio web que usted abra: la dirección de red (IP) de su dispositivo y el nombre del archivo solicitado. No enviamos nada que lo identifique junto con ello. Los archivos que descarga se guardan en el almacenamiento privado de la aplicación en su dispositivo; puede eliminarlos en cualquier momento desde la página del recitador, y se borran al desinstalar la aplicación. Su política de privacidad: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
     <li><strong>Traducciones y tafsir adicionales del Mushaf:</strong> si decide descargar una traducción en otro idioma, la aplicación la obtiene de la Enciclopedia del Noble Corán (QuranEnc). Esta recibe la dirección de red de su dispositivo y el nombre del archivo. Su política de privacidad: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
-    <li><strong>El tiempo en la pantalla del televisor (desactivado por defecto):</strong> si lo activa, la aplicación envía a Open-Meteo las coordenadas de la ciudad elegida, redondeadas a unos 10 km, no la ubicación exacta de su dispositivo, junto con la dirección de red del dispositivo, mientras la pantalla está abierta. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>El tiempo (desactivado por defecto):</strong> si lo elige para un widget en el teléfono, o lo activa en el televisor, la aplicación envía a Open-Meteo las coordenadas de la ciudad elegida, redondeadas a unos 10 km, no la ubicación exacta de su dispositivo, junto con la dirección de red del dispositivo. En el teléfono esto ocurre cuando se actualiza el widget (en cada oración o al abrir la aplicación) y cuando abre la página del tiempo; en el televisor, mientras la pantalla está abierta. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
     <li><strong>Búsqueda por voz:</strong> el botón del micrófono pasa sus palabras al servicio de reconocimiento de voz de su teléfono (normalmente el de Google). Si el paquete de su idioma no está descargado en el teléfono, ese servicio puede enviar su voz a Google para convertirla en texto, según los ajustes de su teléfono. Vird no graba su voz y solo recibe el texto. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
     <li><strong>Enlace con el televisor («Mi televisor»):</strong> el teléfono y Vird en el televisor se comunican solo dentro de la red de su casa (ajustes, recitación y avisos que usted escribe para la pantalla de la mezquita). Nada de ello pasa por internet ni por ningún servidor.</li>
   </ul>
@@ -394,16 +399,296 @@
 </section>
 
 
+<section id="s-id" lang="id" dir="ltr">
+  <h2>Kebijakan Privasi Vird</h2>
+  <div class="date">Tanggal berlaku: 31 Desember 2026</div>
+  <p>Vird adalah aplikasi zikir dan Al-Qur'an untuk ponsel dan TV Android, disediakan gratis dan tanpa iklan oleh Sidal (sidalweb.com). Halaman ini menjelaskan apa yang tetap berada di perangkat Anda, apa yang terhubung ke internet, dan kapan. Singkatnya: <strong>kami tidak mengumpulkan data apa pun tentang Anda; tidak ada akun, pendaftaran, iklan, analitik, atau pelacakan, dan kami tidak memiliki server yang menerima apa pun dari Anda.</strong></p>
+
+  <h3>Yang berfungsi tanpa internet</h3>
+  <p>Zikir, waktu salat, pengingat, widget, kiblat, serta mushaf beserta terjemahan bahasa Turki dan Inggris dan tafsirnya ada di dalam aplikasi dan berfungsi secara offline. Internet hanya digunakan untuk layanan opsional di bawah ini, dan hanya ketika Anda memintanya.</p>
+
+  <h3>Yang terhubung ke internet, dan alasannya</h3>
+  <ul>
+    <li><strong>Tilawah Al-Qur'an:</strong> ketika Anda memutar tilawah atau mengunduh surah, berkas audionya diambil dari domain Quran Foundation (organisasi di balik Quran.com dan QuranReflect): verses.quran.com dan mirrors.quranicaudio.com. Mereka menerima apa yang diterima setiap situs yang Anda buka: alamat jaringan perangkat Anda (IP) dan nama berkas yang diminta. Kami tidak mengirim apa pun yang mengenali Anda. Berkas yang Anda unduh disimpan di penyimpanan pribadi aplikasi di perangkat Anda; Anda dapat menghapusnya kapan saja dari halaman qari, dan berkas itu terhapus saat aplikasi dihapus. Kebijakan privasi mereka: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
+    <li><strong>Terjemahan dan tafsir tambahan untuk mushaf:</strong> jika Anda memilih mengunduh terjemahan dalam bahasa lain, aplikasi mengambilnya dari Ensiklopedia Al-Qur'an (QuranEnc). Mereka menerima alamat jaringan perangkat Anda dan nama berkas. Kebijakan privasi mereka: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
+    <li><strong>Cuaca (nonaktif secara bawaan):</strong> jika Anda memilihnya untuk widget di ponsel atau mengaktifkannya di TV, aplikasi mengirim ke Open-Meteo koordinat kota pilihan Anda yang dibulatkan hingga sekitar 10 km, bukan lokasi persis perangkat Anda, beserta alamat jaringan perangkat. Di ponsel, ini terjadi saat widget diperbarui (pada setiap waktu salat atau ketika Anda membuka aplikasi) dan saat Anda membuka halaman cuaca; di TV, selama layarnya terbuka. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>Pencarian suara:</strong> tombol mikrofon menyerahkan ucapan Anda kepada layanan pengenalan suara di ponsel Anda (biasanya milik Google). Jika paket bahasa Anda belum diunduh di ponsel, layanan itu mungkin mengirim suara Anda ke Google untuk diubah menjadi teks, sesuai pengaturan ponsel Anda. Vird tidak merekam suara Anda dan hanya menerima teksnya. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+    <li><strong>Penghubungan TV (“My TV”):</strong> ponsel dan Vird di TV hanya berkomunikasi di dalam jaringan rumah Anda (pengaturan, tilawah, dan pengumuman yang Anda tulis untuk layar masjid). Tidak ada yang melewati internet atau dikirim ke server mana pun.</li>
+  </ul>
+  <p>Selain penghubungan di dalam rumah, semua koneksi ini terenkripsi (HTTPS). Server layanan-layanan ini mungkin berada di luar negara Anda.</p>
+
+  <h3>Yang tidak pernah kami lakukan</h3>
+  <ul>
+    <li>Kami tidak menjual atau membagikan data Anda, tidak membuat profil iklan darinya, dan tidak menggunakannya untuk melatih model AI.</li>
+    <li>Segala hal tentang ibadah Anda (khatam, zikir, penanda, dan apa yang Anda dengarkan) kami anggap sebagai data sensitif; karena itu semuanya hanya tersimpan di perangkat Anda dan tidak pernah dikirim ke mana pun.</li>
+  </ul>
+
+  <h3>Yang hanya disimpan di perangkat Anda</h3>
+  <ul>
+    <li>Pengaturan Anda: bahasa, kota, metode perhitungan, ukuran teks, pengingat, dan “Peringatanku”.</li>
+    <li>Zikir yang Anda tambahkan, jumlah dan riwayat penghitung, posisi bacaan, khatam dan catatannya, penanda mushaf, dan qari pilihan Anda.</li>
+    <li>Tilawah dan terjemahan yang Anda unduh, serta foto yang Anda pilih untuk layar kunci (“Foto saya”).</li>
+  </ul>
+  <p>Semuanya tetap di dalam aplikasi; menghapus aplikasi atau menghapus datanya di pengaturan ponsel akan menghapus semuanya.</p>
+
+  <h3>Lokasi</h3>
+  <p>Anda dapat memilih kota dari daftar, memasukkan koordinat sendiri, atau meminta lokasi perkiraan Anda. Izin lokasi hanya diminta ketika Anda mengetuk “Lokasi saya saat ini”, dan lokasi hanya dibaca saat aplikasi terbuka. Waktu salat dan kiblat dihitung di perangkat Anda; koordinat tidak dikirim kepada siapa pun, kecuali koordinat kota Anda yang dibulatkan ke layanan cuaca jika Anda mengaktifkannya. Jika “Perbarui lokasi saat bepergian” aktif, saat dibuka aplikasi membandingkan lokasi perkiraan ponsel dengan lokasi yang tersimpan. Anda dapat menonaktifkannya atau mencabut izinnya kapan saja.</p>
+
+  <h3>Ekspor dan impor, berbagi, dan layar kunci</h3>
+  <p>Berkas ekspor disimpan di tempat yang Anda pilih; aplikasi hanya membaca berkas yang Anda pilih untuk diimpor. Gambar untuk dibagikan dibuat di perangkat Anda dan hanya dikirim ke aplikasi yang Anda pilih. Dengan “Foto saya”, Vird hanya mengakses foto yang Anda pilih dan menyimpan salinannya di dalam aplikasi.</p>
+
+  <h3>Pencadangan Android</h3>
+  <p>Jika pencadangan Google aktif, Android mungkin mencadangkan pengaturan dan zikir pribadi Anda ke akun Google Anda. Ini dijalankan oleh Android sesuai pengaturan Anda; kami tidak dapat melihat data tersebut.</p>
+
+  <h3>Izin</h3>
+  <ul>
+    <li><strong>Internet dan status jaringan:</strong> hanya untuk layanan opsional di atas.</li>
+    <li><strong>Notifikasi:</strong> untuk pengingat yang Anda aktifkan, notifikasi waktu salat, dan notifikasi tilawah yang Anda pakai untuk mengendalikannya dari luar aplikasi.</li>
+    <li><strong>Layanan latar depan dan menjaga perangkat tetap aktif:</strong> agar tilawah terus berjalan ketika Anda keluar dari aplikasi atau layar mati.</li>
+    <li><strong>Alarm &amp; pengingat (opsional):</strong> agar pengingat tiba tepat pada menitnya dan hitung mundur widget beralih ke salat berikutnya tepat waktu.</li>
+    <li><strong>Akses Jangan Ganggu (opsional):</strong> hanya untuk “Senyap saat waktu salat”; Vird tidak membaca notifikasi Anda dengannya.</li>
+    <li><strong>Memasang wallpaper:</strong> untuk memasang latar Vird di layar kunci ketika Anda memintanya.</li>
+    <li><strong>Berjalan setelah perangkat dimulai ulang:</strong> untuk menyetel ulang pengingat.</li>
+    <li><strong>Lokasi perkiraan (opsional):</strong> untuk waktu salat di tempat Anda, jika Anda memilih “Lokasi saya saat ini”.</li>
+    <li><strong>Hanya di TV:</strong> “Tampilkan di atas aplikasi lain” (opsional; untuk kartu kecil sebelum setiap salat di atas tayangan yang Anda tonton) dan baris “Lanjutkan menonton” di Google TV (untuk menampilkan posisi Anda di mushaf). Keduanya tetap di TV itu sendiri.</li>
+  </ul>
+
+  <h3>Hak Anda</h3>
+  <p>Karena kami tidak mengumpulkan apa pun tentang Anda, kami tidak memiliki data untuk ditampilkan, diperbaiki, atau dihapus. Semua data Anda ada di perangkat dan di tangan Anda: hapus tilawah yang diunduh dari halaman qari, dan hapus semuanya dengan menghapus data aplikasi atau aplikasinya. Jika Anda memiliki pertanyaan tentang privasi Anda, kami menjawab paling lambat dalam 30 hari.</p>
+
+  <h3>Anak-anak</h3>
+  <p>Aplikasi ini cocok untuk segala usia dan tidak mengumpulkan data dari pengguna mana pun, muda atau tua; tidak ada akun atau pendaftaran.</p>
+
+  <h3>Hubungan kami dengan pihak lain</h3>
+  <p>Vird adalah aplikasi independen, bukan aplikasi resmi Quran Foundation maupun Ensiklopedia Al-Qur'an. Kami menggunakan konten mereka sesuai ketentuan yang mereka terbitkan dan mencantumkan nama mereka, beserta para qari, di “Tentang”.</p>
+
+  <h3>Perubahan pada kebijakan ini</h3>
+  <p>Jika kebijakan ini berubah, kami memperbarui halaman ini beserta tanggal berlakunya, dan mencantumkan perubahan penting dalam catatan pembaruan di Google Play.</p>
+
+  <h3>Kontak</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a> · <a href="../terms/#id">Ketentuan penggunaan</a></p>
+</section>
+
+<section id="s-bn" lang="bn" dir="ltr">
+  <h2>ভির্দ অ্যাপের গোপনীয়তা নীতি</h2>
+  <div class="date">কার্যকর হওয়ার তারিখ: ৩১ ডিসেম্বর ২০২৬</div>
+  <p>ভির্দ অ্যান্ড্রয়েড ফোন ও টিভির জন্য যিকির ও কুরআনের একটি অ্যাপ, যা Sidal (sidalweb.com) বিনামূল্যে ও বিজ্ঞাপন ছাড়া প্রদান করে। কোন তথ্য আপনার ডিভাইসেই থাকে, কী ইন্টারনেটে সংযুক্ত হয় এবং কখন, তা এই পাতায় ব্যাখ্যা করা হয়েছে। সংক্ষেপে: <strong>আমরা আপনার সম্পর্কে কোনো তথ্য সংগ্রহ করি না; কোনো অ্যাকাউন্ট, নিবন্ধন, বিজ্ঞাপন, পরিসংখ্যান বা ট্র্যাকিং নেই, এবং আমাদের এমন কোনো সার্ভার নেই যেখানে আপনার কিছু পৌঁছায়।</strong></p>
+
+  <h3>যা ইন্টারনেট ছাড়া চলে</h3>
+  <p>যিকির, নামাজের সময়, রিমাইন্ডার, উইজেট, কিবলা এবং তুর্কি ও ইংরেজি অনুবাদ ও তাফসীরসহ মুসহাফ অ্যাপের ভেতরেই আছে এবং অফলাইনে কাজ করে। ইন্টারনেট শুধু নিচের ঐচ্ছিক সেবাগুলোর জন্য, এবং কেবল আপনি চাইলে ব্যবহৃত হয়।</p>
+
+  <h3>যা ইন্টারনেটে সংযুক্ত হয়, এবং কেন</h3>
+  <ul>
+    <li><strong>কুরআন তিলাওয়াত:</strong> আপনি তিলাওয়াত চালালে বা কোনো সূরা ডাউনলোড করলে অডিও ফাইল Quran Foundation-এর (Quran.com ও QuranReflect-এর পেছনের সংস্থা) ডোমেইন থেকে আনা হয়: verses.quran.com ও mirrors.quranicaudio.com। আপনি যেকোনো ওয়েবসাইট খুললে তারা যা পায়, এরাও তা-ই পায়: আপনার ডিভাইসের নেটওয়ার্ক ঠিকানা (IP) এবং চাওয়া ফাইলের নাম। এর সঙ্গে আপনার পরিচয় প্রকাশ করে এমন কিছু আমরা পাঠাই না। ডাউনলোড করা ফাইল আপনার ডিভাইসে অ্যাপের নিজস্ব সংরক্ষণস্থানে থাকে; কারীর পাতা থেকে যেকোনো সময় মুছতে পারেন, আর অ্যাপ আনইনস্টল করলে সেগুলোও মুছে যায়। তাদের গোপনীয়তা নীতি: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>।</li>
+    <li><strong>মুসহাফের অতিরিক্ত অনুবাদ ও তাফসীর:</strong> আপনি অন্য ভাষার অনুবাদ ডাউনলোড করতে চাইলে অ্যাপ তা কুরআন এনসাইক্লোপিডিয়া (QuranEnc) থেকে আনে। তারা আপনার ডিভাইসের নেটওয়ার্ক ঠিকানা ও ফাইলের নাম পায়। তাদের গোপনীয়তা নীতি: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>।</li>
+    <li><strong>আবহাওয়া (শুরুতে বন্ধ থাকে):</strong> আপনি ফোনের কোনো উইজেটের জন্য এটি বেছে নিলে বা টিভিতে চালু করলে অ্যাপ Open-Meteo-কে আপনার বেছে নেওয়া শহরের স্থানাঙ্ক প্রায় ১০ কিমি পর্যন্ত পূর্ণাঙ্ক করে পাঠায়, আপনার ডিভাইসের সঠিক অবস্থান নয়; সঙ্গে যায় ডিভাইসের নেটওয়ার্ক ঠিকানা। ফোনে এটি ঘটে উইজেট হালনাগাদ হওয়ার সময় (প্রতি নামাজের ওয়াক্তে বা আপনি অ্যাপ খুললে) এবং আপনি আবহাওয়ার পাতা খুললে; টিভিতে, যতক্ষণ স্ক্রিনটি খোলা থাকে। <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>।</li>
+    <li><strong>কণ্ঠে অনুসন্ধান:</strong> মাইক্রোফোন বোতাম আপনার কথা আপনার ফোনের বাক্‌ শনাক্তকরণ সেবার (সাধারণত Google-এর) কাছে দেয়। ফোনে আপনার ভাষার প্যাক ডাউনলোড করা না থাকলে, আপনার ফোনের সেটিংস অনুযায়ী সেবাটি কথাকে লেখায় রূপান্তরের জন্য আপনার কণ্ঠ Google-এ পাঠাতে পারে। ভির্দ আপনার কণ্ঠ রেকর্ড করে না, শুধু লেখাটুকু পায়। <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>।</li>
+    <li><strong>টিভির সংযোগ (“My TV”):</strong> ফোন ও টিভির ভির্দ শুধু আপনার বাড়ির নেটওয়ার্কের ভেতরে যোগাযোগ করে (সেটিংস, তিলাওয়াত এবং মসজিদের স্ক্রিনের জন্য আপনার লেখা ঘোষণা)। এর কিছুই ইন্টারনেটে বা কোনো সার্ভারে যায় না।</li>
+  </ul>
+  <p>বাড়ির ভেতরের সংযোগটি ছাড়া এসব সংযোগের সবই এনক্রিপ্ট করা (HTTPS)। এসব সেবার সার্ভার আপনার দেশের বাইরে থাকতে পারে।</p>
+
+  <h3>যা আমরা কখনো করি না</h3>
+  <ul>
+    <li>আমরা আপনার তথ্য বিক্রি বা শেয়ার করি না, তা দিয়ে বিজ্ঞাপনের প্রোফাইল বানাই না এবং কৃত্রিম বুদ্ধিমত্তার মডেল প্রশিক্ষণেও ব্যবহার করি না।</li>
+    <li>আপনার ইবাদত-সংক্রান্ত সবকিছুকে (আপনার খতম, যিকির, বুকমার্ক এবং যা শোনেন) আমরা সংবেদনশীল তথ্য হিসেবে গণ্য করি; তাই তা শুধু আপনার ডিভাইসেই থাকে এবং কখনো কোথাও পাঠানো হয় না।</li>
+  </ul>
+
+  <h3>যা শুধু আপনার ডিভাইসে সংরক্ষিত থাকে</h3>
+  <ul>
+    <li>আপনার সেটিংস: ভাষা, শহর, হিসাবের পদ্ধতি, লেখার আকার, রিমাইন্ডার ও “আমার সতর্কবার্তা”।</li>
+    <li>আপনার যোগ করা যিকির, গণনার মোট সংখ্যা ও ইতিহাস, পড়ার অবস্থান, আপনার খতম ও তার রেকর্ড, মুসহাফের বুকমার্ক এবং আপনার বেছে নেওয়া কারী।</li>
+    <li>আপনার ডাউনলোড করা তিলাওয়াত ও অনুবাদ এবং লক স্ক্রিনের জন্য বেছে নেওয়া ছবি (“আমার ছবি”)।</li>
+  </ul>
+  <p>এগুলো অ্যাপের ভেতরেই থাকে; অ্যাপ আনইনস্টল করলে বা ফোনের সেটিংস থেকে এর ডেটা মুছলে সবই মুছে যায়।</p>
+
+  <h3>অবস্থান</h3>
+  <p>আপনি তালিকা থেকে শহর বেছে নিতে, নিজে স্থানাঙ্ক লিখতে বা আপনার আনুমানিক অবস্থান চাইতে পারেন। কেবল “আমার বর্তমান অবস্থান” চাপলেই অবস্থানের অনুমতি চাওয়া হয়, এবং কেবল অ্যাপ খোলা থাকলেই অবস্থান পড়া হয়। নামাজের সময় ও কিবলা আপনার ডিভাইসেই হিসাব করা হয়; স্থানাঙ্ক কাউকে পাঠানো হয় না, শুধু আপনি আবহাওয়া চালু করলে আপনার শহরের পূর্ণাঙ্ক করা স্থানাঙ্ক সেই সেবায় যায়। “ভ্রমণে অবস্থান হালনাগাদ করুন” চালু থাকলে অ্যাপ খোলার সময় ফোনের আনুমানিক অবস্থানকে আপনার সংরক্ষিত অবস্থানের সঙ্গে মিলিয়ে দেখে। আপনি যেকোনো সময় এটি বন্ধ করতে বা অনুমতি ফিরিয়ে নিতে পারেন।</p>
+
+  <h3>রপ্তানি ও আমদানি, শেয়ার এবং লক স্ক্রিন</h3>
+  <p>রপ্তানি করা ফাইল আপনার বেছে নেওয়া জায়গায় সংরক্ষিত হয়; আমদানির জন্য আপনি যে ফাইল বেছে নেন অ্যাপ শুধু সেটিই পড়ে। শেয়ারের ছবি আপনার ডিভাইসেই তৈরি হয় এবং শুধু আপনার বেছে নেওয়া অ্যাপে যায়। “আমার ছবি”-তে ভির্দ শুধু আপনার বেছে নেওয়া ছবিটিই পায় এবং তার একটি কপি অ্যাপের ভেতরে রাখে।</p>
+
+  <h3>অ্যান্ড্রয়েড ব্যাকআপ</h3>
+  <p>Google ব্যাকআপ চালু থাকলে অ্যান্ড্রয়েড আপনার সেটিংস ও নিজের যিকির আপনার Google অ্যাকাউন্টে ব্যাকআপ করতে পারে। এটি আপনার সেটিংস অনুযায়ী অ্যান্ড্রয়েড পরিচালনা করে; আমরা সেই তথ্য দেখতে পাই না।</p>
+
+  <h3>অনুমতি</h3>
+  <ul>
+    <li><strong>ইন্টারনেট ও নেটওয়ার্কের অবস্থা:</strong> শুধু উপরের ঐচ্ছিক সেবাগুলোর জন্য।</li>
+    <li><strong>নোটিফিকেশন:</strong> আপনার চালু করা রিমাইন্ডার, নামাজের সময়ের নোটিফিকেশন এবং অ্যাপের বাইরে থেকে তিলাওয়াত নিয়ন্ত্রণের নোটিফিকেশনের জন্য।</li>
+    <li><strong>ফোরগ্রাউন্ড সেবা ও ডিভাইস জাগিয়ে রাখা:</strong> যাতে আপনি অ্যাপ থেকে বেরিয়ে গেলে বা স্ক্রিন বন্ধ থাকলেও তিলাওয়াত চলতে থাকে।</li>
+    <li><strong>অ্যালার্ম ও রিমাইন্ডার (ঐচ্ছিক):</strong> যাতে রিমাইন্ডার ঠিক মিনিটে আসে এবং উইজেটের ক্ষণগণনা সময়মতো পরের নামাজে যায়।</li>
+    <li><strong>“বিরক্ত করবেন না” অ্যাক্সেস (ঐচ্ছিক):</strong> শুধু “নামাজের সময় নীরব”-এর জন্য; ভির্দ এর মাধ্যমে আপনার নোটিফিকেশন পড়ে না।</li>
+    <li><strong>ওয়ালপেপার বসানো:</strong> আপনি চাইলে লক স্ক্রিনে ভির্দের পটভূমি বসানোর জন্য।</li>
+    <li><strong>ডিভাইস পুনরায় চালুর পর চলা:</strong> রিমাইন্ডারগুলো আবার নির্ধারণ করার জন্য।</li>
+    <li><strong>আনুমানিক অবস্থান (ঐচ্ছিক):</strong> “আমার বর্তমান অবস্থান” বেছে নিলে আপনার জায়গার নামাজের সময়ের জন্য।</li>
+    <li><strong>শুধু টিভিতে:</strong> “অন্য অ্যাপের উপরে দেখানো” (ঐচ্ছিক; আপনি যা দেখছেন তার ওপর প্রতি নামাজের আগে একটি ছোট কার্ডের জন্য) এবং Google TV-র “দেখা চালিয়ে যান” সারি (মুসহাফে আপনার অবস্থান দেখানোর জন্য)। দুটিই টিভির ভেতরেই থাকে।</li>
+  </ul>
+
+  <h3>আপনার অধিকার</h3>
+  <p>আমরা আপনার সম্পর্কে কিছুই সংগ্রহ করি না বলে দেখানো, সংশোধন বা মোছার মতো কোনো তথ্য আমাদের কাছে নেই। আপনার সব তথ্য আপনার ডিভাইসে ও আপনার হাতে: ডাউনলোড করা তিলাওয়াত কারীর পাতা থেকে মুছুন, আর অ্যাপের ডেটা মুছে বা আনইনস্টল করে সবকিছু মুছুন। আপনার গোপনীয়তা নিয়ে কোনো প্রশ্ন থাকলে আমরা সর্বোচ্চ ৩০ দিনের মধ্যে উত্তর দিই।</p>
+
+  <h3>শিশু</h3>
+  <p>অ্যাপটি সব বয়সের জন্য উপযোগী এবং ছোট-বড় কোনো ব্যবহারকারীর তথ্য সংগ্রহ করে না; কোনো অ্যাকাউন্ট বা নিবন্ধন নেই।</p>
+
+  <h3>অন্যদের সঙ্গে আমাদের সম্পর্ক</h3>
+  <p>ভির্দ একটি স্বাধীন অ্যাপ; এটি Quran Foundation বা কুরআন এনসাইক্লোপিডিয়ার আনুষ্ঠানিক অ্যাপ নয়। আমরা তাদের প্রকাশিত শর্ত অনুযায়ী তাদের বিষয়বস্তু ব্যবহার করি এবং “সম্পর্কে” পাতায় কারীদের সঙ্গে তাদের নাম উল্লেখ করি।</p>
+
+  <h3>এই নীতির পরিবর্তন</h3>
+  <p>নীতি পরিবর্তিত হলে আমরা এই পাতা ও এর কার্যকর হওয়ার তারিখ হালনাগাদ করি এবং গুরুত্বপূর্ণ পরিবর্তন Google Play-এর আপডেট নোটে উল্লেখ করি।</p>
+
+  <h3>যোগাযোগ</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a> · <a href="../terms/#bn">ব্যবহারের শর্তাবলি</a></p>
+</section>
+
+<section id="s-fa" lang="fa" dir="rtl">
+  <h2>سیاست حریم خصوصی وِرد</h2>
+  <div class="date">تاریخ اجرا: ۳۱ دسامبر ۲۰۲۶</div>
+  <p>وِرد برنامه‌ای برای اذکار و قرآن روی گوشی‌ها و تلویزیون‌های اندرویدی است که Sidal (sidalweb.com) آن را رایگان و بدون تبلیغ ارائه می‌کند. این صفحه توضیح می‌دهد چه چیزی روی دستگاه شما می‌ماند، چه چیزی به اینترنت وصل می‌شود و چه زمانی. خلاصه: <strong>ما هیچ داده‌ای دربارهٔ شما جمع نمی‌کنیم؛ نه حسابی هست، نه ثبت‌نامی، نه تبلیغی، نه آمارگیری و نه ردیابی، و هیچ سروری نداریم که چیزی از شما به آن برسد.</strong></p>
+
+  <h3>آنچه بدون اینترنت کار می‌کند</h3>
+  <p>اذکار، اوقات نماز، یادآوری‌ها، ویجت‌ها، قبله، و مصحف با ترجمه‌های ترکی و انگلیسی و تفسیر آن درون برنامه‌اند و بدون اتصال کار می‌کنند. اینترنت فقط برای خدمات اختیاری زیر به کار می‌رود، آن هم فقط وقتی شما بخواهید.</p>
+
+  <h3>آنچه به اینترنت وصل می‌شود، و چرا</h3>
+  <ul>
+    <li><strong>تلاوت قرآن:</strong> وقتی تلاوتی را پخش یا سوره‌ای را دانلود می‌کنید، فایل‌های صوتی از دامنه‌های بنیاد قرآن (Quran Foundation، صاحب Quran.com و QuranReflect) گرفته می‌شود: verses.quran.com و mirrors.quranicaudio.com. به آن‌ها همان می‌رسد که به هر وب‌سایتی که باز می‌کنید می‌رسد: نشانی شبکهٔ دستگاه شما (IP) و نام فایل درخواستی. همراه آن چیزی که شما را بشناساند نمی‌فرستیم. فایل‌های دانلودشده در فضای خصوصی برنامه روی دستگاه شما نگه داشته می‌شود؛ هر زمان بخواهید از صفحهٔ قاری پاکشان می‌کنید، و با حذف برنامه نیز پاک می‌شوند. سیاست حریم خصوصی آن‌ها: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>.</li>
+    <li><strong>ترجمه‌ها و تفسیرهای اضافی مصحف:</strong> اگر دانلود ترجمه‌ای به زبان دیگر را انتخاب کنید، برنامه آن را از دانشنامهٔ قرآن کریم (QuranEnc) می‌گیرد. نشانی شبکهٔ دستگاه شما و نام فایل به آن‌ها می‌رسد. سیاست حریم خصوصی آن‌ها: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>.</li>
+    <li><strong>آب‌وهوا (به‌طور پیش‌فرض خاموش):</strong> اگر آن را برای ویجتی روی گوشی انتخاب کنید یا روی تلویزیون روشن کنید، برنامه مختصات شهر انتخابی شما را که تا حدود ۱۰ کیلومتر گرد شده است، نه موقعیت دقیق دستگاهتان را، همراه نشانی شبکهٔ دستگاه به Open-Meteo می‌فرستد. روی گوشی، این کار هنگام به‌روز شدن ویجت (در هر وقت نماز یا وقتی برنامه را باز می‌کنید) و هنگام باز کردن صفحهٔ آب‌وهوا انجام می‌شود؛ و روی تلویزیون، تا وقتی آن صفحه باز است. <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>.</li>
+    <li><strong>جست‌وجوی صوتی:</strong> دکمهٔ میکروفون گفتهٔ شما را به سرویس تشخیص گفتار گوشی (معمولاً از Google) می‌سپارد. اگر بستهٔ زبان شما روی گوشی دانلود نشده باشد، آن سرویس ممکن است بنا بر تنظیمات گوشی، صدای شما را برای تبدیل به متن به Google بفرستد. وِرد صدای شما را ضبط نمی‌کند و فقط متن را می‌گیرد. <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+    <li><strong>اتصال تلویزیون (“My TV”):</strong> گوشی و وِرد روی تلویزیون فقط درون شبکهٔ خانهٔ شما با هم ارتباط دارند (تنظیمات، تلاوت، و اطلاعیه‌هایی که برای صفحهٔ مسجد می‌نویسید). هیچ‌کدام از اینترنت نمی‌گذرد و به هیچ سروری نمی‌رسد.</li>
+  </ul>
+  <p>جز اتصال درون خانه، همهٔ این ارتباط‌ها رمزگذاری شده‌اند (HTTPS). سرورهای این خدمات ممکن است بیرون از کشور شما باشند.</p>
+
+  <h3>آنچه هرگز انجام نمی‌دهیم</h3>
+  <ul>
+    <li>داده‌های شما را نمی‌فروشیم و به اشتراک نمی‌گذاریم، از آن‌ها نمایهٔ تبلیغاتی نمی‌سازیم و برای آموزش مدل‌های هوش مصنوعی به کارشان نمی‌بریم.</li>
+    <li>هرچه را به عبادت شما مربوط است (ختم، اذکار، نشانه‌ها و آنچه گوش می‌دهید) دادهٔ حساس می‌دانیم؛ از این رو فقط روی دستگاه شما می‌ماند و هرگز جایی فرستاده نمی‌شود.</li>
+  </ul>
+
+  <h3>آنچه فقط روی دستگاه شما ذخیره می‌شود</h3>
+  <ul>
+    <li>تنظیمات شما: زبان، شهر، روش محاسبه، اندازهٔ متن، یادآوری‌ها و «هشدارهای من».</li>
+    <li>اذکاری که می‌افزایید، شمار و تاریخچهٔ شمارنده، جای خواندن، ختم شما و سابقهٔ آن، نشانه‌های مصحف و قاری انتخابی.</li>
+    <li>تلاوت‌ها و ترجمه‌هایی که دانلود می‌کنید، و عکسی که برای صفحهٔ قفل برمی‌گزینید («عکس من»).</li>
+  </ul>
+  <p>این‌ها درون برنامه می‌مانند؛ با حذف برنامه یا پاک کردن داده‌های آن از تنظیمات گوشی، همه پاک می‌شوند.</p>
+
+  <h3>موقعیت مکانی</h3>
+  <p>می‌توانید شهرتان را از فهرست انتخاب کنید، مختصات را خودتان وارد کنید یا موقعیت تقریبی‌تان را بخواهید. مجوز موقعیت فقط وقتی درخواست می‌شود که «موقعیت کنونی من» را بزنید، و موقعیت فقط هنگام باز بودن برنامه خوانده می‌شود. اوقات نماز و قبله روی دستگاه شما محاسبه می‌شود؛ مختصات برای هیچ‌کس فرستاده نمی‌شود، جز مختصات گردشدهٔ شهرتان برای سرویس آب‌وهوا، اگر آن را روشن کنید. اگر «به‌روزرسانی موقعیت هنگام سفر» روشن باشد، برنامه هنگام باز شدن، موقعیت تقریبی گوشی را با موقعیت ذخیره‌شده مقایسه می‌کند. هر زمان بخواهید می‌توانید آن را خاموش کنید یا مجوز را پس بگیرید.</p>
+
+  <h3>برون‌بری و درون‌ریزی، اشتراک‌گذاری و صفحهٔ قفل</h3>
+  <p>فایل برون‌بری در جایی که انتخاب می‌کنید ذخیره می‌شود؛ برنامه فقط فایلی را که برای درون‌ریزی برمی‌گزینید می‌خواند. تصویر اشتراک‌گذاری روی دستگاه شما ساخته می‌شود و فقط به برنامه‌ای که انتخاب می‌کنید می‌رود. در «عکس من»، وِرد فقط به عکسی که برمی‌گزینید دسترسی دارد و نسخه‌ای از آن را درون برنامه نگه می‌دارد.</p>
+
+  <h3>پشتیبان‌گیری اندروید</h3>
+  <p>اگر پشتیبان‌گیری Google روشن باشد، اندروید ممکن است تنظیمات و اذکار شخصی شما را در حساب Google شما پشتیبان بگیرد. این کار را اندروید بنا بر تنظیمات شما انجام می‌دهد؛ ما آن داده‌ها را نمی‌بینیم.</p>
+
+  <h3>مجوزها</h3>
+  <ul>
+    <li><strong>اینترنت و وضعیت شبکه:</strong> فقط برای خدمات اختیاری بالا.</li>
+    <li><strong>اعلان‌ها:</strong> برای یادآوری‌هایی که روشن می‌کنید، اعلان وقت نماز، و اعلان تلاوت که با آن از بیرون برنامه تلاوت را کنترل می‌کنید.</li>
+    <li><strong>سرویس پیش‌زمینه و بیدار نگه داشتن دستگاه:</strong> تا وقتی از برنامه بیرون می‌روید یا صفحه خاموش است، تلاوت ادامه یابد.</li>
+    <li><strong>زنگ‌ها و یادآوری‌ها (اختیاری):</strong> تا یادآوری‌ها سر دقیقه برسند و شمارش معکوس ویجت‌ها به‌موقع به نماز بعدی برود.</li>
+    <li><strong>دسترسی «مزاحم نشوید» (اختیاری):</strong> فقط برای «بی‌صدا در وقت نماز»؛ وِرد با آن اعلان‌های شما را نمی‌خواند.</li>
+    <li><strong>تنظیم تصویر زمینه:</strong> برای گذاشتن پس‌زمینهٔ وِرد روی صفحهٔ قفل، وقتی شما بخواهید.</li>
+    <li><strong>اجرا پس از راه‌اندازی دوباره:</strong> برای تنظیم دوبارهٔ یادآوری‌ها.</li>
+    <li><strong>موقعیت تقریبی (اختیاری):</strong> برای اوقات نماز در جای شما، اگر «موقعیت کنونی من» را انتخاب کنید.</li>
+    <li><strong>فقط روی تلویزیون:</strong> «نمایش روی برنامه‌های دیگر» (اختیاری؛ برای کارتی کوچک پیش از هر نماز روی آنچه تماشا می‌کنید) و ردیف «ادامهٔ تماشا» در Google TV (برای نشان دادن جای شما در مصحف). هر دو روی خود تلویزیون می‌مانند.</li>
+  </ul>
+
+  <h3>حقوق شما</h3>
+  <p>چون چیزی دربارهٔ شما جمع نمی‌کنیم، داده‌ای نداریم که نشان دهیم، اصلاح کنیم یا پاک کنیم. همهٔ داده‌هایتان روی دستگاه و در اختیار خود شماست: تلاوت‌های دانلودشده را از صفحهٔ قاری پاک کنید، و همه‌چیز را با پاک کردن داده‌های برنامه یا حذف آن. اگر پرسشی دربارهٔ حریم خصوصی خود دارید، حداکثر ظرف ۳۰ روز پاسخ می‌دهیم.</p>
+
+  <h3>کودکان</h3>
+  <p>برنامه برای همهٔ سنین مناسب است و از هیچ کاربری، خردسال یا بزرگسال، داده‌ای جمع نمی‌کند؛ نه حسابی هست و نه ثبت‌نامی.</p>
+
+  <h3>نسبت ما با دیگران</h3>
+  <p>وِرد برنامه‌ای مستقل است و برنامهٔ رسمی بنیاد قرآن یا دانشنامهٔ قرآن کریم نیست. از محتوای آن‌ها طبق شرایط منتشرشدهٔ خودشان استفاده می‌کنیم و نامشان را همراه قاریان در «دربارهٔ برنامه» می‌آوریم.</p>
+
+  <h3>تغییر این سیاست</h3>
+  <p>اگر این سیاست تغییر کند، این صفحه و تاریخ اجرای آن را به‌روز می‌کنیم و تغییرات مهم را در یادداشت‌های به‌روزرسانی Google Play می‌آوریم.</p>
+
+  <h3>تماس</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a> · <a href="../terms/#fa">شرایط استفاده</a></p>
+</section>
+
+<section id="s-ur" lang="ur" dir="rtl">
+  <h2>وِرد کی رازداری کی پالیسی</h2>
+  <div class="date">نفاذ کی تاریخ: 31 دسمبر 2026</div>
+  <p>وِرد اینڈرائیڈ فون اور ٹی وی کے لیے اذکار اور قرآن کی ایپ ہے، جسے Sidal (sidalweb.com) مفت اور بغیر اشتہار پیش کرتا ہے۔ یہ صفحہ بتاتا ہے کہ کیا آپ کے آلے پر رہتا ہے، کیا انٹرنیٹ سے جڑتا ہے اور کب۔ خلاصہ: <strong>ہم آپ کے بارے میں کوئی ڈیٹا جمع نہیں کرتے؛ نہ اکاؤنٹ ہے، نہ اندراج، نہ اشتہار، نہ اعداد و شمار اور نہ ٹریکنگ، اور ہمارا کوئی ایسا سرور نہیں جس تک آپ کی کوئی چیز پہنچے۔</strong></p>
+
+  <h3>جو انٹرنیٹ کے بغیر چلتا ہے</h3>
+  <p>اذکار، اوقاتِ نماز، یاد دہانیاں، ویجیٹس، قبلہ، اور ترکی و انگریزی ترجموں اور تفسیر کے ساتھ مصحف ایپ کے اندر ہیں اور آف لائن کام کرتے ہیں۔ انٹرنیٹ صرف نیچے دی گئی اختیاری خدمات کے لیے استعمال ہوتا ہے، اور صرف جب آپ چاہیں۔</p>
+
+  <h3>جو انٹرنیٹ سے جڑتا ہے، اور کیوں</h3>
+  <ul>
+    <li><strong>قرآن کی تلاوت:</strong> جب آپ تلاوت چلاتے یا کوئی سورت ڈاؤن لوڈ کرتے ہیں تو آڈیو فائلیں قرآن فاؤنڈیشن (Quran Foundation، جو Quran.com اور QuranReflect چلاتی ہے) کے ڈومینز سے آتی ہیں: verses.quran.com اور mirrors.quranicaudio.com۔ انہیں وہی کچھ ملتا ہے جو آپ کی کھولی ہوئی ہر ویب سائٹ کو ملتا ہے: آپ کے آلے کا نیٹ ورک پتا (IP) اور مطلوبہ فائل کا نام۔ ہم اس کے ساتھ آپ کی شناخت کرنے والی کوئی چیز نہیں بھیجتے۔ ڈاؤن لوڈ کی گئی فائلیں آپ کے آلے پر ایپ کی نجی جگہ میں رہتی ہیں؛ آپ قاری کے صفحے سے جب چاہیں انہیں حذف کر سکتے ہیں، اور ایپ ہٹانے پر وہ بھی حذف ہو جاتی ہیں۔ ان کی رازداری کی پالیسی: <a href="https://quranicaudio.com/privacy">quranicaudio.com/privacy</a>۔</li>
+    <li><strong>مصحف کے اضافی ترجمے اور تفسیریں:</strong> اگر آپ کسی دوسری زبان کا ترجمہ ڈاؤن لوڈ کرنا چاہیں تو ایپ اسے قرآن انسائیکلوپیڈیا (QuranEnc) سے لاتی ہے۔ انہیں آپ کے آلے کا نیٹ ورک پتا اور فائل کا نام ملتا ہے۔ ان کی رازداری کی پالیسی: <a href="https://quranenc.com/android_privacy_policy.html">quranenc.com</a>۔</li>
+    <li><strong>موسم (ابتدا میں بند):</strong> اگر آپ اسے فون کے کسی ویجیٹ کے لیے منتخب کریں یا ٹی وی پر چالو کریں تو ایپ Open-Meteo کو آپ کے منتخب شہر کے محددات تقریباً 10 کلومیٹر تک گول کر کے بھیجتی ہے، آپ کے آلے کا درست مقام نہیں، اور ساتھ آلے کا نیٹ ورک پتا۔ فون پر یہ ویجیٹ کے تازہ ہونے پر (ہر نماز کے وقت یا جب آپ ایپ کھولیں) اور موسم کا صفحہ کھولنے پر ہوتا ہے؛ ٹی وی پر، جب تک وہ اسکرین کھلی رہے۔ <a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>۔</li>
+    <li><strong>آواز سے تلاش:</strong> مائیکروفون کا بٹن آپ کی بات آپ کے فون کی آواز پہچاننے والی سروس (عموماً Google کی) کو دیتا ہے۔ اگر آپ کی زبان کا پیک فون پر ڈاؤن لوڈ نہ ہو تو وہ سروس، آپ کے فون کی ترتیبات کے مطابق، آواز کو متن میں بدلنے کے لیے Google کو بھیج سکتی ہے۔ وِرد آپ کی آواز ریکارڈ نہیں کرتا اور صرف متن لیتا ہے۔ <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>۔</li>
+    <li><strong>ٹی وی سے ربط (“My TV”):</strong> فون اور ٹی وی پر وِرد صرف آپ کے گھر کے نیٹ ورک کے اندر بات کرتے ہیں (ترتیبات، تلاوت، اور وہ اعلانات جو آپ مسجد کی اسکرین کے لیے لکھیں)۔ اس میں سے کچھ بھی انٹرنیٹ سے نہیں گزرتا اور نہ کسی سرور تک جاتا ہے۔</li>
+  </ul>
+  <p>گھر کے اندر کے ربط کے سوا یہ تمام رابطے خفیہ کردہ (HTTPS) ہیں۔ ان خدمات کے سرور آپ کے ملک سے باہر ہو سکتے ہیں۔</p>
+
+  <h3>جو ہم کبھی نہیں کرتے</h3>
+  <ul>
+    <li>ہم آپ کا ڈیٹا نہ بیچتے ہیں نہ کسی سے بانٹتے ہیں، نہ اس سے اشتہاری پروفائل بناتے ہیں، اور نہ اسے مصنوعی ذہانت کے ماڈلز کی تربیت میں استعمال کرتے ہیں۔</li>
+    <li>آپ کی عبادت سے متعلق ہر چیز (آپ کا ختم، اذکار، نشانات اور جو آپ سنتے ہیں) کو ہم حساس ڈیٹا سمجھتے ہیں؛ اسی لیے وہ صرف آپ کے آلے پر رہتا ہے اور کبھی کہیں نہیں بھیجا جاتا۔</li>
+  </ul>
+
+  <h3>جو صرف آپ کے آلے پر محفوظ ہوتا ہے</h3>
+  <ul>
+    <li>آپ کی ترتیبات: زبان، شہر، حساب کا طریقہ، متن کا سائز، یاد دہانیاں اور «میرے الرٹ»۔</li>
+    <li>آپ کے شامل کیے ہوئے اذکار، گنتی کے مجموعے اور تاریخچہ، پڑھنے کا مقام، آپ کا ختم اور اس کا ریکارڈ، مصحف کے نشانات، اور آپ کا منتخب قاری۔</li>
+    <li>آپ کی ڈاؤن لوڈ کی ہوئی تلاوتیں اور ترجمے، اور لاک اسکرین کے لیے منتخب تصویر («میری تصویر»)۔</li>
+  </ul>
+  <p>یہ سب ایپ کے اندر رہتا ہے؛ ایپ ہٹانے یا فون کی ترتیبات سے اس کا ڈیٹا صاف کرنے پر سب حذف ہو جاتا ہے۔</p>
+
+  <h3>مقام</h3>
+  <p>آپ فہرست سے اپنا شہر منتخب کر سکتے ہیں، خود محددات لکھ سکتے ہیں، یا اپنا تقریبی مقام طلب کر سکتے ہیں۔ مقام کی اجازت صرف «میرا موجودہ مقام» دبانے پر مانگی جاتی ہے، اور مقام صرف ایپ کھلی ہونے پر پڑھا جاتا ہے۔ نماز کے اوقات اور قبلہ آپ کے آلے پر نکالے جاتے ہیں؛ محددات کسی کو نہیں بھیجے جاتے، سوائے آپ کے شہر کے گول کیے ہوئے محددات کے جو موسم چالو کرنے پر اس کی سروس کو جاتے ہیں۔ اگر «سفر میں مقام اپ ڈیٹ کریں» چالو ہو تو ایپ کھلنے پر فون کے تقریبی مقام کا آپ کے محفوظ مقام سے موازنہ کرتی ہے۔ آپ جب چاہیں اسے بند کر سکتے ہیں یا اجازت واپس لے سکتے ہیں۔</p>
+
+  <h3>برآمد و درآمد، شیئر کرنا، اور لاک اسکرین</h3>
+  <p>برآمد کی فائل وہاں محفوظ ہوتی ہے جہاں آپ چاہیں؛ ایپ صرف وہی فائل پڑھتی ہے جو آپ درآمد کے لیے منتخب کریں۔ شیئر کی تصویر آپ کے آلے پر بنتی ہے اور صرف آپ کی منتخب ایپ کو جاتی ہے۔ «میری تصویر» میں وِرد صرف آپ کی منتخب تصویر تک پہنچتا ہے اور اس کی ایک نقل ایپ کے اندر رکھتا ہے۔</p>
+
+  <h3>اینڈرائیڈ بیک اپ</h3>
+  <p>اگر Google بیک اپ چالو ہو تو اینڈرائیڈ آپ کی ترتیبات اور آپ کے اپنے اذکار کا بیک اپ آپ کے Google اکاؤنٹ میں رکھ سکتا ہے۔ یہ اینڈرائیڈ آپ کی ترتیبات کے مطابق کرتا ہے؛ ہم وہ ڈیٹا نہیں دیکھ سکتے۔</p>
+
+  <h3>اجازتیں</h3>
+  <ul>
+    <li><strong>انٹرنیٹ اور نیٹ ورک کی حالت:</strong> صرف اوپر دی گئی اختیاری خدمات کے لیے۔</li>
+    <li><strong>اطلاعات:</strong> آپ کی چالو کی ہوئی یاد دہانیوں، نماز کے وقت کی اطلاع، اور تلاوت کی اس اطلاع کے لیے جس سے آپ ایپ کے باہر سے تلاوت کو قابو کرتے ہیں۔</li>
+    <li><strong>پیش منظر سروس اور آلے کو جگائے رکھنا:</strong> تاکہ ایپ سے نکلنے یا اسکرین بند ہونے پر بھی تلاوت جاری رہے۔</li>
+    <li><strong>الارم اور یاد دہانیاں (اختیاری):</strong> تاکہ یاد دہانیاں عین منٹ پر آئیں اور ویجیٹس کی الٹی گنتی وقت پر اگلی نماز پر جائے۔</li>
+    <li><strong>«ڈسٹرب نہ کریں» تک رسائی (اختیاری):</strong> صرف «نماز کے وقت خاموش» کے لیے؛ وِرد اس سے آپ کی اطلاعات نہیں پڑھتا۔</li>
+    <li><strong>وال پیپر لگانا:</strong> آپ کے کہنے پر وِرد کا پس منظر لاک اسکرین پر لگانے کے لیے۔</li>
+    <li><strong>آلہ دوبارہ چلنے کے بعد چلنا:</strong> یاد دہانیاں دوبارہ ترتیب دینے کے لیے۔</li>
+    <li><strong>تقریبی مقام (اختیاری):</strong> آپ کی جگہ کے اوقاتِ نماز کے لیے، اگر آپ «میرا موجودہ مقام» منتخب کریں۔</li>
+    <li><strong>صرف ٹی وی پر:</strong> «دوسری ایپس کے اوپر دکھانا» (اختیاری؛ ہر نماز سے پہلے آپ کی دیکھی جانے والی چیز پر ایک چھوٹے کارڈ کے لیے) اور Google TV کی «دیکھنا جاری رکھیں» قطار (مصحف میں آپ کا مقام دکھانے کے لیے)۔ دونوں ٹی وی ہی پر رہتے ہیں۔</li>
+  </ul>
+
+  <h3>آپ کے حقوق</h3>
+  <p>چونکہ ہم آپ کے بارے میں کچھ جمع نہیں کرتے، ہمارے پاس دکھانے، درست کرنے یا حذف کرنے کو کوئی ڈیٹا نہیں۔ آپ کا سارا ڈیٹا آپ کے آلے پر اور آپ کے ہاتھ میں ہے: ڈاؤن لوڈ کی ہوئی تلاوتیں قاری کے صفحے سے حذف کریں، اور سب کچھ ایپ کا ڈیٹا صاف کر کے یا ایپ ہٹا کر۔ اگر آپ کو اپنی رازداری کے بارے میں کوئی سوال ہو تو ہم زیادہ سے زیادہ 30 دن میں جواب دیتے ہیں۔</p>
+
+  <h3>بچے</h3>
+  <p>ایپ ہر عمر کے لیے موزوں ہے اور کسی چھوٹے یا بڑے صارف کا ڈیٹا جمع نہیں کرتی؛ نہ اکاؤنٹ ہے نہ اندراج۔</p>
+
+  <h3>دوسروں سے ہمارا تعلق</h3>
+  <p>وِرد ایک آزاد ایپ ہے، قرآن فاؤنڈیشن یا قرآن انسائیکلوپیڈیا کی سرکاری ایپ نہیں۔ ہم ان کا مواد ان کی شائع کردہ شرائط کے مطابق استعمال کرتے ہیں اور قاریوں کے ساتھ ان کا ذکر «ایپ کے بارے میں» میں کرتے ہیں۔</p>
+
+  <h3>اس پالیسی میں تبدیلیاں</h3>
+  <p>اگر یہ بدلے تو ہم یہ صفحہ اور اس کے نفاذ کی تاریخ تازہ کرتے ہیں، اور اہم تبدیلیاں Google Play کے اپ ڈیٹ نوٹس میں بتاتے ہیں۔</p>
+
+  <h3>رابطہ</h3>
+  <p><a href="mailto:sidalapps@gmail.com">sidalapps@gmail.com</a> · <a href="../terms/#ur">استعمال کی شرائط</a></p>
+</section>
+
 </main>
 <footer>© 2026 Sidal · <a href="https://www.sidalweb.com/">sidalweb.com</a></footer>
 <script>
 (function(){
-  var sub={ar:"سياسة الخصوصية",tr:"Gizlilik Politikası",en:"Privacy Policy",fr:"Politique de confidentialité",es:"Política de privacidad"};
+  var sub={ar:"سياسة الخصوصية",tr:"Gizlilik Politikası",en:"Privacy Policy",fr:"Politique de confidentialité",es:"Política de privacidad",id:"Kebijakan Privasi",bn:"গোপনীয়তা নীতি",fa:"سیاست حریم خصوصی",ur:"رازداری کی پالیسی"};
   function show(l){
     if(!sub[l]) l="ar";
     document.querySelectorAll("section").forEach(function(s){s.classList.toggle("on",s.id==="s-"+l)});
     document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
-    document.documentElement.lang=l; document.documentElement.dir=(l==="ar")?"rtl":"ltr";
+    document.documentElement.lang=l; document.documentElement.dir=/^(ar|fa|ur)$/.test(l)?"rtl":"ltr";
     document.getElementById("sub").textContent=sub[l];
     if(history.replaceState) history.replaceState(null,"","#"+l);
   }
